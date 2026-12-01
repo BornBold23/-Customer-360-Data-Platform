@@ -1,1 +1,3 @@
-polars
+polars==2.2.0
+psycopg[binary]==3.3.9
+python-dotenv

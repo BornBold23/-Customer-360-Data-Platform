@@ -1,17 +1,21 @@
-# Virtual environment
+# Python virtual environment
 .venv/
 
 # Python cache
 __pycache__/
 *.pyc
 
+# Environment variables
+.env
+.env.*
+
 # Large datasets
 data/raw/
 data/processed/
 
-# Temporary files
+# Logs
 *.log
-.DS_Store
 
-# Environment variables
-.env
+# Temporary files
+.DS_Store
+.vscode/
